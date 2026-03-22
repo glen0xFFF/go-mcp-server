@@ -1,0 +1,10 @@
+.git
+.gitignore
+.gocache
+.vscode
+.idea
+*.log
+*.tmp
+coverage.out
+bin/
+dist/
